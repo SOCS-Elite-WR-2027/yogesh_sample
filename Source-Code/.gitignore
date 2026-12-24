@@ -1,0 +1,7 @@
+# Android signing secrets & local paths
+keystore.properties
+*.jks
+*.keystore
+local.properties
+.gradle/
+**/build/
